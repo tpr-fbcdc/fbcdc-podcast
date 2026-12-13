@@ -1,5 +1,11 @@
 [
  {
+  "date": "Dec 11",
+  "title": "Bad Company",
+  "url": "https://mailchi.mp/firstbaptistdc/26_12_11_update",
+  "img": "https://tpr-fbcdc.github.io/fbcdc-podcast/update/26_12_11_update.jpg"
+ },
+ {
   "date": "Dec 4",
   "title": "Speak Anyway",
   "url": "https://mailchi.mp/firstbaptistdc/26_12_06_update",
@@ -10,11 +16,5 @@
   "title": "More Than Enough",
   "url": "https://mailchi.mp/firstbaptistdc/26_11_20_update",
   "img": "https://tpr-fbcdc.github.io/fbcdc-podcast/update/26_11_20_update.jpg"
- },
- {
-  "date": "Nov 13",
-  "title": "Wonder, Woe, and Walking in the Way of Christ",
-  "url": "https://mailchi.mp/firstbaptistdc/26_11_13_update",
-  "img": "https://tpr-fbcdc.github.io/fbcdc-podcast/update/26_11_13_update.jpg"
  }
 ]
